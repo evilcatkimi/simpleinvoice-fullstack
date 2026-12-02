@@ -1,7 +1,7 @@
 # SimpleInvoice API image: build with the full toolchain, ship only compiled JS and production dependencies.
 
 # Pinned by digest (Dependabot bumps it): the build is reproducible and a moved tag cannot swap the base image.
-FROM node:24-alpine@sha256:ebfe2f90462722a7a4de65e91990e97fe0d401c70e0e762c5b53302f905ec1c1 AS base
+FROM node:25-alpine@sha256:bdf2cca6fe3dabd014ea60163eca3f0f7015fbd5c7ee1b0e9ccb4ced6eb02ef4 AS base
 WORKDIR /app
 
 # Full dependency tree (TypeScript, Nest CLI) for the build.
